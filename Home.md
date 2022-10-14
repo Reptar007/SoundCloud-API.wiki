@@ -14,7 +14,7 @@ Documentation of the API routes used to make requests to the database.
 
 ***
 
-[DATABASE SCHEMA]
+[DATABASE SCHEMA](https://github.com/Reptar007/SoundCloud-API/wiki/DB-SCHEMA)
 
 SQLite3 database schema.
 
