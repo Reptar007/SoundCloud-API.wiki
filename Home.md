@@ -8,7 +8,7 @@ Raptor Music is a full-stack application that is based on SoundCloud. In Raptor 
 
 ***
 
-[API DOCUMENTATION]
+[API DOCUMENTATION](https://github.com/Reptar007/SoundCloud-API/wiki/API-DOCUMENTATION)
 
 Documentation of the API routes used to make requests to the database.
 
