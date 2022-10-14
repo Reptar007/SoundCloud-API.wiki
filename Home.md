@@ -26,6 +26,6 @@ List of the functional features of the app.
 
 ***
 
-[REDUX STORE SHAPE]
+[REDUX STORE SHAPE](https://github.com/Reptar007/SoundCloud-API/wiki/SoundCloud-Redux-Store-Shape)
 
 Pseudo code that illustrates the state of the Redux store for the two features that will be implemented. 
