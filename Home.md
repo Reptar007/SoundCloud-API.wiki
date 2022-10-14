@@ -20,7 +20,7 @@ SQLite3 database schema.
 
 ***
 
-[FEATURE LIST]
+[FEATURE LIST](https://github.com/Reptar007/SoundCloud-API/wiki/FEATURES)
 
 List of the functional features of the app. 
 
