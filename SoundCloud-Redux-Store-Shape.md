@@ -1,4 +1,4 @@
-```
+``` js
 store = {
     Songs: {
         allSongs: {
