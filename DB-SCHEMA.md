@@ -1,0 +1,1 @@
+![soundcloud-dbdiagram](./assets/images/soundcloud_dbdiagram.png)
